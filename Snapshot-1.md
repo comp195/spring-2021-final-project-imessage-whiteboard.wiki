@@ -17,6 +17,7 @@ This page exists to summarize the work done and the work remaining for snapshot 
 - No activities are currently behind schedule
 - The next activity (which will be included in snapshot 2) is to take drawn input from a user's finger or Apple Pencil (stylus)
 
+
 ***
 
 ## Challenges
