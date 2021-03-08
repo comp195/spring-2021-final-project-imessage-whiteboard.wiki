@@ -5,6 +5,7 @@
 # Activities to be completed:
 - Set up Swift TouchUI library to record what a user touches on the screen
 - This task was scheduled for last week but is behind
+- The next task is to take user input via text boxes, not just touch
 
 # Gantt chart
 - The Gantt chart can be accessed at https://app.agantty.com/?locale=en#/project/771937. Professor Canniff and Kyle should be added to the Gantt chart's page so that they can see it. If this does not work, please email me.
