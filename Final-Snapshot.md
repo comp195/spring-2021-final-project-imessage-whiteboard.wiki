@@ -4,6 +4,8 @@ Most recently, I finished the networking, which was a complete bear of a task. I
 # Postponed features and adjustments:
 I would love to refactor a lot of this code in the future as there is a lack of organization in the main Swift class. That would require the use of some Swift delegators, which are somewhat complex to implement. I'll leave that in the "Future goals" category.
 
+I also ditched the idea of letting people download their whiteboards. It would be nice but isn't part of the core functionality of my project. At some point, I had to do a slightly smaller number of tasks and do them well instead of doing all of them in a subpar manner. One good goal for me in the future is to try and work in a team instead of working alone! While it was more practical for me to work alone this year, future apps could benefit from others' time as well so all tasks can get accomplished in the allotted time. 
+
 # Project plan:
 
 # Testing:
@@ -11,4 +13,4 @@ For this project, I chose to go with a more well-rounded system test instead of 
 
 # Challenges 
 - The biggest challenge was serializing data and working with iMessage sessions to transfer data from client to server. Eventually, after hours of looking through the Swift docs, I was able to outline the architecture for it and complete it. 
-- challenge number 2 was 
+- challenge number 2 was learning Swift. I find it to be a really powerful and elegant language, with a few sharp corners. I struggled with delegates and learning to use the emulator, but once I figured them out, those tools really helped me out.
