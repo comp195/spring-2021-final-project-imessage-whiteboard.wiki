@@ -1,6 +1,8 @@
 # Completed activities:
+Most recently, I finished the networking, which was a complete bear of a task. In its current state, my app does what I proposed it would do at the start of this semester: One user's text and drawings are instantaneously transferred to another user's whiteboard in a completely collaborative style. Another thing I pushed recently was a settings page. It's just something simple to let a user change their font size and the color of their scribbling. All in all, the app is done! In the next section, I'll explain some features I cut in order to make the app better and let me finish on time. 
 
 # Postponed features and adjustments:
+I would love to refactor a lot of this code in the future as there is a lack of organization in the main Swift class. That would require the use of some Swift delegators, which are somewhat complex to implement. I'll leave that in the "Future goals" category.
 
 # Project plan:
 
@@ -9,3 +11,4 @@ For this project, I chose to go with a more well-rounded system test instead of 
 
 # Challenges 
 - The biggest challenge was serializing data and working with iMessage sessions to transfer data from client to server. Eventually, after hours of looking through the Swift docs, I was able to outline the architecture for it and complete it. 
+- challenge number 2 was 
